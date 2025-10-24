@@ -1,0 +1,131 @@
+[2025-10-23 17:17:47] [INFO] ✅ Replicated to http://localhost:5001 successfully
+[2025-10-23 17:17:49] [INFO] ✅ Replicated to http://localhost:5002 successfully
+[2025-10-23 17:24:27] [INFO] ✅ Replicated to http://localhost:5001 successfully
+[2025-10-23 17:24:29] [INFO] ✅ Replicated to http://localhost:5002 successfully
+[2025-10-23 17:28:46] [INFO] ✅ Replicated to http://localhost:5001 successfully
+[2025-10-23 17:28:48] [INFO] ✅ Replicated to http://localhost:5002 successfully
+[2025-10-25 03:00:43] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:00:45] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:00:47] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:00:47] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 03:00:52] [INFO] Replicated to http://localhost:5001 successfully
+[2025-10-25 03:00:53] [ERROR] Lỗi khi gửi request đến http://localhost:5000: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=3)
+[2025-10-25 03:00:54] [INFO] Replicated to http://localhost:5002 successfully
+[2025-10-25 03:01:53] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:01:55] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:01:57] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:01:57] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 03:32:55] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:32:57] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:32:59] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:32:59] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 03:33:03] [INFO] Replicated to http://localhost:5001 successfully
+[2025-10-25 03:33:04] [ERROR] Lỗi khi gửi request đến http://localhost:5000: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=3)
+[2025-10-25 03:33:05] [INFO] Replicated to http://localhost:5002 successfully
+[2025-10-25 03:33:38] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:33:40] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:33:42] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:33:42] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 03:39:07] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:39:09] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:39:11] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:39:11] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
+[2025-10-25 03:39:15] [INFO] Replicated to http://localhost:5000 successfully
+[2025-10-25 03:39:16] [ERROR] Lỗi khi gửi request đến http://localhost:5002: HTTPConnectionPool(host='localhost', port=5002): Read timed out. (read timeout=3)
+[2025-10-25 03:39:17] [INFO] Replicated to http://localhost:5001 successfully
+[2025-10-25 03:40:35] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:40:37] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:40:39] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:40:39] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 03:40:41] [ERROR] Lỗi khi gửi request đến http://localhost:5000: Expecting value: line 1 column 1 (char 0)
+[2025-10-25 03:42:03] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:42:05] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:42:07] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:42:07] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 03:42:11] [INFO] Replicated to http://localhost:5000 successfully
+[2025-10-25 03:42:12] [ERROR] Lỗi khi gửi request đến http://localhost:5001: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=3)
+[2025-10-25 03:42:13] [INFO] Replicated to http://localhost:5002 successfully
+[2025-10-25 03:44:49] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:44:51] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:44:53] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:44:53] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
+[2025-10-25 03:44:55] [ERROR] Lỗi khi gửi request đến http://localhost:5002: Expecting value: line 1 column 1 (char 0)
+[2025-10-25 03:45:05] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:45:07] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:45:09] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:45:09] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 03:45:11] [ERROR] Lỗi khi gửi request đến http://localhost:5000: Expecting value: line 1 column 1 (char 0)
+[2025-10-25 03:45:16] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:45:18] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:45:20] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:45:20] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 03:45:24] [INFO] Replicated to http://localhost:5000 successfully
+[2025-10-25 03:45:25] [ERROR] Lỗi khi gửi request đến http://localhost:5001: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=3)
+[2025-10-25 03:45:26] [INFO] Replicated to http://localhost:5002 successfully
+[2025-10-25 03:46:33] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:46:35] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:46:37] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:46:37] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
+[2025-10-25 03:49:17] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:49:19] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:49:22] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:49:22] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 03:50:09] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:50:11] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:50:13] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:50:13] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 03:50:19] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 03:50:21] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 03:50:23] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 03:50:23] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
+[2025-10-25 04:00:08] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:00:10] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:00:12] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:00:12] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 04:00:14] [ERROR] Lỗi khi gửi request đến http://localhost:5000: Expecting value: line 1 column 1 (char 0)
+[2025-10-25 04:00:23] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:00:25] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:00:27] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:00:27] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 04:00:31] [INFO] Replicated to http://localhost:5000 successfully
+[2025-10-25 04:00:32] [ERROR] Lỗi khi gửi request đến http://localhost:5001: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=3)
+[2025-10-25 04:00:33] [INFO] Replicated to http://localhost:5002 successfully
+[2025-10-25 04:00:37] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:00:39] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:00:41] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:00:41] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
+[2025-10-25 04:00:46] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:00:48] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:00:50] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:00:50] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 04:03:20] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:03:22] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:03:26] [ERROR] Node http://localhost:5002 không phản hồi: HTTPConnectionPool(host='localhost', port=5002): Max retries exceeded with url: /data (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000279B3D64510>, 'Connection to localhost timed out. (connect timeout=2)'))
+[2025-10-25 04:03:26] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 04:03:30] [INFO] Replicated to http://localhost:5000 successfully
+[2025-10-25 04:03:31] [ERROR] Lỗi khi gửi request đến http://localhost:5001: HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=3)
+[2025-10-25 04:03:34] [ERROR] Error replicating to http://localhost:5002: HTTPConnectionPool(host='localhost', port=5002): Max retries exceeded with url: /replicate (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000011D21867BD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-10-25 04:03:38] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:03:40] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:03:44] [ERROR] Node http://localhost:5002 không phản hồi: HTTPConnectionPool(host='localhost', port=5002): Max retries exceeded with url: /data (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000279B3D578D0>, 'Connection to localhost timed out. (connect timeout=2)'))
+[2025-10-25 04:03:44] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 04:08:36] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:08:38] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:08:40] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:08:40] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 04:09:03] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:09:05] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:09:07] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:09:07] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
+[2025-10-25 04:09:12] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:09:14] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:09:16] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:09:16] [INFO] Gửi yêu cầu INSERT đến http://localhost:5000
+[2025-10-25 04:09:21] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:09:24] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:09:26] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:09:26] [INFO] Gửi yêu cầu INSERT đến http://localhost:5001
+[2025-10-25 04:09:32] [INFO] Node http://localhost:5000 đang hoạt động.
+[2025-10-25 04:09:34] [INFO] Node http://localhost:5001 đang hoạt động.
+[2025-10-25 04:09:36] [INFO] Node http://localhost:5002 đang hoạt động.
+[2025-10-25 04:09:36] [INFO] Gửi yêu cầu INSERT đến http://localhost:5002
